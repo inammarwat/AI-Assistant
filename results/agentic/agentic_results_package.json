@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-04-27 12:17:34",
+  "total_queries": 30,
+  "total_chunks": 831,
+  "total_vectors": 1662,
+  "config": {
+    "synthesis_model": "llama-3.3-70b-versatile",
+    "critic_model": "llama-3.1-8b-instant",
+    "critic_enabled_for": "multi_constraint and comparative only",
+    "deduplication": "chunk-level (source + content prefix)",
+    "max_refinement_iterations": 2
+  },
+  "agentic_metrics_summary": {
+    "mean_critic_score": 2.9,
+    "mean_total_time": 1.5149015267690022,
+    "complete_rate": 0.8333333333333334,
+    "mean_docs_retrieved": 4.433333333333334,
+    "mean_unique_sources": 1.7
+  },
+  "comparison_summary": {
+    "baseline_completeness": 0.4295858946755113,
+    "agentic_completeness": 0.22207107226247427,
+    "mean_improvement": -0.20751482241303698,
+    "baseline_hallucination": 0.2968253968253968,
+    "agentic_hallucination": 0.6300000000000002,
+    "queries_improved": 8,
+    "total_queries": 30
+  }
+}

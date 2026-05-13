@@ -1,0 +1,41 @@
+{
+  "vector_store_path": "d:\\AL_Farabi\\4th-semester\\Master_Dissertation\\Agentic-RAG-Assistant\\chroma_db",
+  "total_chunks": 831,
+  "total_vectors": 2493,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "source_types": {
+    "pdf": 265,
+    "web": 566
+  },
+  "categories": {
+    "general": 34,
+    "scholarship": 33,
+    "program": 305,
+    "admission": 45,
+    "fees": 113,
+    "academic_rules": 43,
+    "visa": 14,
+    "housing": 1,
+    "services": 243
+  },
+  "program_levels": {
+    "unknown": 371,
+    "master": 153,
+    "bachelor": 110,
+    "phd": 197
+  },
+  "top_sources": {
+    "Academic-policy_Академическая политика 2025-2026 (англ).pdf": 174,
+    "https://farabi.university/students/19": 133,
+    "https://farabi.university/students/23": 66,
+    "https://farabi.university/students/32": 62,
+    "AI_Regulation_2024.pdf": 54,
+    "https://farabi.university/students/34": 46,
+    "https://farabi.university/students/22": 45,
+    "Booklet_KazNU_2025.pdf": 37,
+    "https://farabi.university/students/31": 36,
+    "https://farabi.university/students/20": 28
+  },
+  "creation_date": "2026-05-13 08:20:09"
+}

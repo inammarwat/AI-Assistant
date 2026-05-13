@@ -1,0 +1,472 @@
+[
+  {
+    "query_id": 1,
+    "domain": "academic",
+    "query_type": "simple_factual",
+    "original_query": "What is the minimum transfer GPA for a Master's student to move from the 1st to the 2nd year?",
+    "sub_queries": [
+      {
+        "text": "What is the minimum transfer GPA for a Master's student to move from the 1st to the 2nd year?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 2,
+    "domain": "academic",
+    "query_type": "simple_factual",
+    "original_query": "How many academic credits must a bachelor's student complete to graduate under the standard 4-year program?",
+    "sub_queries": [
+      {
+        "text": "How many academic credits must a bachelor's student complete to graduate under the standard 4-year program?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 3,
+    "domain": "academic",
+    "query_type": "simple_factual",
+    "original_query": "What happens if a student misses more than 50% of lessons in a discipline without a valid excuse?",
+    "sub_queries": [
+      {
+        "text": "What happens if a student misses more than 50% of lessons in a discipline without a valid excuse?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 4,
+    "domain": "academic",
+    "query_type": "simple_factual",
+    "original_query": "What is the formula for calculating GPA according to the Academic Policy?",
+    "sub_queries": [
+      {
+        "text": "What is the formula for calculating GPA according to the Academic Policy?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 5,
+    "domain": "academic",
+    "query_type": "comparative",
+    "original_query": "What is the difference between FX and F grades?",
+    "sub_queries": [
+      {
+        "text": "What does an FX grade mean in the Al-Farabi Kazakh National University grading system?",
+        "purpose": "Retrieve the definition and criteria for the FX grade",
+        "priority": 1
+      },
+      {
+        "text": "What does an F grade mean in the Al-Farabi Kazakh National University grading system?",
+        "purpose": "Retrieve the definition and criteria for the F grade",
+        "priority": 1
+      }
+    ],
+    "reasoning": "The query is comparative, asking for the difference between two specific items (FX and F grades). According to the rules, this requires exactly 2 sub-queries to retrieve independent information for each grade type. No further decomposition is needed as each sub-query targets a single, distinct fact.",
+    "expected_answer_structure": "A comparative explanation listing the specific criteria for FX, the specific criteria for F, and a summary of the key differences (e.g., pass/fail status, impact on GPA, conditions for conversion)."
+  },
+  {
+    "query_id": 6,
+    "domain": "academic",
+    "query_type": "multi_constraint",
+    "original_query": "I am a 3rd-year bachelor's student with a GPA of 2.15. Can I be promoted to the next year? What happens to my state grant if I am retained?",
+    "sub_queries": [
+      {
+        "text": "What is the minimum GPA required for promotion to the next year for a 3rd-year bachelor's student at Al-Farabi Kazakh National University?",
+        "purpose": "Determine if the student's current GPA of 2.15 meets the academic threshold for promotion.",
+        "priority": 1
+      },
+      {
+        "text": "What are the consequences for a state grant if a student is retained (not promoted) due to low GPA?",
+        "purpose": "Determine the financial impact on the student's grant status in the event of retention.",
+        "priority": 2
+      }
+    ],
+    "reasoning": "The query contains two distinct conditions requiring different knowledge domains: academic promotion rules (academic domain) and financial aid regulations (scholarship domain). These cannot be answered by a single document, so they are decomposed into two independent sub-queries. The first is prioritized as it determines the primary outcome (promotion vs. retention), while the second addresses the secondary consequence.",
+    "expected_answer_structure": "First, state whether the student is eligible for promotion based on the 2.15 GPA threshold. Second, explain the specific status of the state grant (e.g., suspended, continued, or converted) if the student is retained."
+  },
+  {
+    "query_id": 7,
+    "domain": "academic",
+    "query_type": "simple_factual",
+    "original_query": "If a student receives an FX grade, what opportunity do they have and what is the deadline?",
+    "sub_queries": [
+      {
+        "text": "If a student receives an FX grade, what opportunity do they have and what is the deadline?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 8,
+    "domain": "academic",
+    "query_type": "simple_factual",
+    "original_query": "How is the final grade for a course calculated using midterm and final exam scores?",
+    "sub_queries": [
+      {
+        "text": "How is the final grade for a course calculated using midterm and final exam scores?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 9,
+    "domain": "ai_regulation",
+    "query_type": "simple_factual",
+    "original_query": "What are the rules for using generative AI during final examinations?",
+    "sub_queries": [
+      {
+        "text": "What are the rules for using generative AI during final examinations?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 10,
+    "domain": "academic",
+    "query_type": "simple_factual",
+    "original_query": "What is the grading system at KazNU? Explain letter grades and numeric equivalents.",
+    "sub_queries": [
+      {
+        "text": "What is the grading system at KazNU? Explain letter grades and numeric equivalents.",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 11,
+    "domain": "ai_regulation",
+    "query_type": "simple_factual",
+    "original_query": "When a student uses ChatGPT to prepare an assignment, what specific information must they include in the submission?",
+    "sub_queries": [
+      {
+        "text": "When a student uses ChatGPT to prepare an assignment, what specific information must they include in the submission?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 12,
+    "domain": "ai_regulation",
+    "query_type": "simple_factual",
+    "original_query": "What are the main principles of artificial intelligence functioning according to the university AI Regulation?",
+    "sub_queries": [
+      {
+        "text": "What are the main principles of artificial intelligence functioning according to the university AI Regulation?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 13,
+    "domain": "ai_regulation",
+    "query_type": "multi_constraint",
+    "original_query": "Can a student use generative AI in their master's dissertation? What conditions must be met?",
+    "sub_queries": [
+      {
+        "text": "What are the rules regarding the use of generative AI in master's dissertations at Al-Farabi Kazakh National University?",
+        "purpose": "Determine if generative AI usage is permitted and identify the core policy stance.",
+        "priority": 1
+      },
+      {
+        "text": "What specific conditions, citations, or disclosure requirements must be met when using generative AI in a dissertation?",
+        "purpose": "Retrieve the specific constraints and procedural steps required for compliance.",
+        "priority": 2
+      }
+    ],
+    "reasoning": "The query asks two distinct questions: 1) Permission (Yes/No) and 2) Conditions. These require different information retrieval paths (policy existence vs. specific constraints). Decomposing into 2 sub-queries ensures unique, non-overlapping retrieval from the 'ai_regulation' domain without over-segmenting.",
+    "expected_answer_structure": "A direct confirmation of permission status followed by a bulleted list of mandatory conditions (e.g., citation format, disclosure statements, approval processes)."
+  },
+  {
+    "query_id": 14,
+    "domain": "ai_regulation",
+    "query_type": "simple_factual",
+    "original_query": "How can students use AI tools in their studies according to university policy?",
+    "sub_queries": [
+      {
+        "text": "How can students use AI tools in their studies according to university policy?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 15,
+    "domain": "scholarship",
+    "query_type": "simple_factual",
+    "original_query": "What types of social support does the university provide to low-income students?",
+    "sub_queries": [
+      {
+        "text": "What types of social support does the university provide to low-income students?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 16,
+    "domain": "scholarship",
+    "query_type": "simple_factual",
+    "original_query": "What happens to a student's state educational grant if they are retained for a repeated year of study?",
+    "sub_queries": [
+      {
+        "text": "What happens to a student's state educational grant if they are retained for a repeated year of study?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 17,
+    "domain": "scholarship",
+    "query_type": "simple_factual",
+    "original_query": "What GPA grades qualify a student for a state scholarship?",
+    "sub_queries": [
+      {
+        "text": "What GPA grades qualify a student for a state scholarship?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 18,
+    "domain": "admission",
+    "query_type": "simple_factual",
+    "original_query": "How many times per year are foreign citizens admitted to bachelor's and master's programs at KazNU?",
+    "sub_queries": [
+      {
+        "text": "How many times per year are foreign citizens admitted to bachelor's and master's programs at KazNU?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 19,
+    "domain": "admission",
+    "query_type": "simple_factual",
+    "original_query": "What is the maximum allowed academic difference in credits when transferring from another university to KazNU?",
+    "sub_queries": [
+      {
+        "text": "What is the maximum allowed academic difference in credits when transferring from another university to KazNU?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 20,
+    "domain": "admission",
+    "query_type": "simple_factual",
+    "original_query": "Can a student transfer from one educational program to another within the same group of educational programs while keeping their grant?",
+    "sub_queries": [
+      {
+        "text": "Can a student transfer from one educational program to another within the same group of educational programs while keeping their grant?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 21,
+    "domain": "general",
+    "query_type": "simple_factual",
+    "original_query": "What is the mission of Al-Farabi Kazakh National University?",
+    "sub_queries": [
+      {
+        "text": "What is the mission of Al-Farabi Kazakh National University?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 22,
+    "domain": "general",
+    "query_type": "simple_factual",
+    "original_query": "What is the main goal of KazNU according to its development strategy?",
+    "sub_queries": [
+      {
+        "text": "What is the main goal of KazNU according to its development strategy?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 23,
+    "domain": "general",
+    "query_type": "simple_factual",
+    "original_query": "How many faculties does KazNU have? Name at least five.",
+    "sub_queries": [
+      {
+        "text": "How many faculties does KazNU have? Name at least five.",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 24,
+    "domain": "general",
+    "query_type": "simple_factual",
+    "original_query": "What services does the Keremet center provide for students?",
+    "sub_queries": [
+      {
+        "text": "What services does the Keremet center provide for students?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 25,
+    "domain": "general",
+    "query_type": "simple_factual",
+    "original_query": "What is the Univer information system used for?",
+    "sub_queries": [
+      {
+        "text": "What is the Univer information system used for?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 26,
+    "domain": "distance_learning",
+    "query_type": "simple_factual",
+    "original_query": "What platforms does KazNU use for Massive Open Online Courses (MOOCs)?",
+    "sub_queries": [
+      {
+        "text": "What platforms does KazNU use for Massive Open Online Courses (MOOCs)?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 27,
+    "domain": "distance_learning",
+    "query_type": "simple_factual",
+    "original_query": "What are the rules for students who need to study using distance learning technologies for medical reasons?",
+    "sub_queries": [
+      {
+        "text": "What are the rules for students who need to study using distance learning technologies for medical reasons?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 28,
+    "domain": "academic",
+    "query_type": "simple_factual",
+    "original_query": "What is the summer semester for and how long does it last?",
+    "sub_queries": [
+      {
+        "text": "What is the summer semester for and how long does it last?",
+        "purpose": "Direct retrieval of factual information",
+        "priority": 1
+      }
+    ],
+    "reasoning": "Simple factual query: no decomposition needed. Single retrieval is sufficient.",
+    "expected_answer_structure": "Direct answer with the requested fact, number, or definition."
+  },
+  {
+    "query_id": 29,
+    "domain": "academic",
+    "query_type": "multi_constraint",
+    "original_query": "My master's program requires me to publish my research results. What is the university's recommendation for where to publish, and what are the rules for declaring AI use in that publication?",
+    "sub_queries": [
+      {
+        "text": "What are the university's recommendations for publishing research results in the Master's program?",
+        "purpose": "Retrieve specific guidelines on recommended publication venues or journals for Master's students.",
+        "priority": 1
+      },
+      {
+        "text": "What are the rules for declaring AI use in academic publications at Al-Farabi Kazakh National University?",
+        "purpose": "Retrieve specific regulations regarding AI disclosure in dissertations and research papers.",
+        "priority": 2
+      }
+    ],
+    "reasoning": "The query asks two distinct questions: one about publication recommendations (academic domain) and one about AI declaration rules (ai_regulation domain). These require different knowledge sources and cannot be answered by a single retrieval. Therefore, it is decomposed into 2 sub-queries to ensure precise retrieval without over-decomposition.",
+    "expected_answer_structure": "A structured response containing: 1) A list of recommended publication venues or criteria for Master's students, and 2) A clear explanation of the mandatory AI disclosure requirements for research papers."
+  },
+  {
+    "query_id": 30,
+    "domain": "academic",
+    "query_type": "multi_constraint",
+    "original_query": "The Academic Policy says a student can be expelled for violating academic integrity. What specific actions constitute a violation according to the Academic Integrity Policy?",
+    "sub_queries": [
+      {
+        "text": "What specific actions constitute a violation of academic integrity according to the Academic Integrity Policy at Al-Farabi Kazakh National University?",
+        "purpose": "Retrieve the list of specific behaviors defined as academic integrity violations.",
+        "priority": 1
+      }
+    ],
+    "reasoning": "The user is asking for a single specific fact: the definition of academic integrity violations. Although the query mentions expulsion as context, the core request is to list the violations. According to the rules for SIMPLE_FACTUAL queries, this should not be decomposed further as it can be answered directly from one document (the Academic Integrity Policy). Decomposing into 'expulsion rules' and 'violation definitions' would be over-decomposition since the user specifically asks for the violations themselves.",
+    "expected_answer_structure": "A clear list or bullet points detailing the specific actions (e.g., plagiarism, cheating, fabrication) that are considered violations under the university's policy."
+  }
+]

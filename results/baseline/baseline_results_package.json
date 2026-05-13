@@ -1,0 +1,290 @@
+{
+  "timestamp": "2026-05-13 11:10:16",
+  "total_queries": 30,
+  "vector_store_info": {
+    "total_chunks": 831,
+    "total_vectors": 2493
+  },
+  "llm_info": {
+    "model": "llama-3.3-70b-versatile",
+    "temperature": 0.1
+  },
+  "overall_metrics": {
+    "avg_completeness": 0.5065167336209776,
+    "avg_hallucination": 0.2211111111111111,
+    "avg_precision": 0.7083333333333334,
+    "avg_retrieval_time": 1.0359666029612222
+  },
+  "query_level_metrics": [
+    {
+      "query_id": 1,
+      "category": "simple_factual",
+      "domain": "academic",
+      "completeness_score": 0.9166666666666666,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 0.3527369499206543
+    },
+    {
+      "query_id": 2,
+      "category": "simple_factual",
+      "domain": "academic",
+      "completeness_score": 1.0,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 0.3253164291381836
+    },
+    {
+      "query_id": 3,
+      "category": "simple_factual",
+      "domain": "academic",
+      "completeness_score": 0.8461538461538461,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 0.5400030612945557
+    },
+    {
+      "query_id": 4,
+      "category": "simple_factual",
+      "domain": "academic",
+      "completeness_score": 0.6666666666666666,
+      "hallucination_rate": 0.25,
+      "precision_at_k": 0.75,
+      "retrieval_time": 0.9360876083374023
+    },
+    {
+      "query_id": 5,
+      "category": "comparative",
+      "domain": "academic",
+      "completeness_score": 0.6666666666666666,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 2.0183706283569336
+    },
+    {
+      "query_id": 6,
+      "category": "multi_constraint",
+      "domain": "academic",
+      "completeness_score": 0.7777777777777778,
+      "hallucination_rate": 0.2,
+      "precision_at_k": 1.0,
+      "retrieval_time": 1.3418819904327393
+    },
+    {
+      "query_id": 7,
+      "category": "simple_factual",
+      "domain": "academic",
+      "completeness_score": 0.3684210526315789,
+      "hallucination_rate": 0.2,
+      "precision_at_k": 1.0,
+      "retrieval_time": 0.9295508861541748
+    },
+    {
+      "query_id": 8,
+      "category": "simple_factual",
+      "domain": "academic",
+      "completeness_score": 0.5555555555555556,
+      "hallucination_rate": 0.2,
+      "precision_at_k": 1.0,
+      "retrieval_time": 1.1462538242340088
+    },
+    {
+      "query_id": 9,
+      "category": "multi_constraint",
+      "domain": "ai_regulation",
+      "completeness_score": 0.5185185185185185,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 0.75,
+      "retrieval_time": 1.4457321166992188
+    },
+    {
+      "query_id": 10,
+      "category": "simple_factual",
+      "domain": "academic",
+      "completeness_score": 0.6875,
+      "hallucination_rate": 0.6666666666666666,
+      "precision_at_k": 0.75,
+      "retrieval_time": 1.7766242027282715
+    },
+    {
+      "query_id": 11,
+      "category": "multi_constraint",
+      "domain": "ai_regulation",
+      "completeness_score": 0.8695652173913043,
+      "hallucination_rate": 0.25,
+      "precision_at_k": 0.5,
+      "retrieval_time": 0.8667452335357666
+    },
+    {
+      "query_id": 12,
+      "category": "simple_factual",
+      "domain": "ai_regulation",
+      "completeness_score": 0.3076923076923077,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 0.75,
+      "retrieval_time": 1.4752185344696045
+    },
+    {
+      "query_id": 13,
+      "category": "multi_constraint",
+      "domain": "ai_regulation",
+      "completeness_score": 0.4166666666666667,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 1.1305806636810303
+    },
+    {
+      "query_id": 14,
+      "category": "multi_constraint",
+      "domain": "ai_regulation",
+      "completeness_score": 0.5,
+      "hallucination_rate": 0.16666666666666666,
+      "precision_at_k": 0.75,
+      "retrieval_time": 1.3220925331115723
+    },
+    {
+      "query_id": 15,
+      "category": "simple_factual",
+      "domain": "scholarship",
+      "completeness_score": 0.391304347826087,
+      "hallucination_rate": 0.2,
+      "precision_at_k": 0.0,
+      "retrieval_time": 1.0494608879089355
+    },
+    {
+      "query_id": 16,
+      "category": "simple_factual",
+      "domain": "scholarship",
+      "completeness_score": 0.045454545454545456,
+      "hallucination_rate": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 0.25321197509765625
+    },
+    {
+      "query_id": 17,
+      "category": "simple_factual",
+      "domain": "scholarship",
+      "completeness_score": 0.1111111111111111,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 0.75,
+      "retrieval_time": 0.2433016300201416
+    },
+    {
+      "query_id": 18,
+      "category": "simple_factual",
+      "domain": "admission",
+      "completeness_score": 1.0,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 0.5,
+      "retrieval_time": 0.484896183013916
+    },
+    {
+      "query_id": 19,
+      "category": "simple_factual",
+      "domain": "admission",
+      "completeness_score": 0.0,
+      "hallucination_rate": 1.0,
+      "precision_at_k": 0.75,
+      "retrieval_time": 0.24856901168823242
+    },
+    {
+      "query_id": 20,
+      "category": "simple_factual",
+      "domain": "admission",
+      "completeness_score": 0.0,
+      "hallucination_rate": 1.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 0.36475133895874023
+    },
+    {
+      "query_id": 21,
+      "category": "simple_factual",
+      "domain": "general",
+      "completeness_score": 0.0,
+      "hallucination_rate": 1.0,
+      "precision_at_k": 0.25,
+      "retrieval_time": 0.3430602550506592
+    },
+    {
+      "query_id": 22,
+      "category": "simple_factual",
+      "domain": "general",
+      "completeness_score": 0.8,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 0.75,
+      "retrieval_time": 1.9530360698699951
+    },
+    {
+      "query_id": 23,
+      "category": "simple_factual",
+      "domain": "general",
+      "completeness_score": 0.16666666666666666,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 0.0,
+      "retrieval_time": 1.4213504791259766
+    },
+    {
+      "query_id": 24,
+      "category": "simple_factual",
+      "domain": "general",
+      "completeness_score": 0.07142857142857142,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 0.0,
+      "retrieval_time": 0.7061433792114258
+    },
+    {
+      "query_id": 25,
+      "category": "simple_factual",
+      "domain": "general",
+      "completeness_score": 0.4,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 0.0,
+      "retrieval_time": 2.432882070541382
+    },
+    {
+      "query_id": 26,
+      "category": "simple_factual",
+      "domain": "distance_learning",
+      "completeness_score": 0.7777777777777778,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 0.0,
+      "retrieval_time": 1.2604835033416748
+    },
+    {
+      "query_id": 27,
+      "category": "multi_constraint",
+      "domain": "distance_learning",
+      "completeness_score": 0.9,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 1.4178264141082764
+    },
+    {
+      "query_id": 28,
+      "category": "simple_factual",
+      "domain": "academic",
+      "completeness_score": 0.85,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 0.7906818389892578
+    },
+    {
+      "query_id": 29,
+      "category": "multi_constraint",
+      "domain": "academic",
+      "completeness_score": 0.5172413793103449,
+      "hallucination_rate": 0.0,
+      "precision_at_k": 1.0,
+      "retrieval_time": 2.0871636867523193
+    },
+    {
+      "query_id": 30,
+      "category": "multi_constraint",
+      "domain": "academic",
+      "completeness_score": 0.06666666666666667,
+      "hallucination_rate": 0.5,
+      "precision_at_k": 1.0,
+      "retrieval_time": 0.41498470306396484
+    }
+  ]
+}

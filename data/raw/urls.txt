@@ -1,0 +1,19 @@
+#KaZNU official web URLs 
+https://farabi.university/students?lang=en
+https://farabi.university/students/17
+https://farabi.university/students/19
+https://farabi.university/students/20
+https://farabi.university/students/22
+https://farabi.university/students/23
+https://farabi.university/students/24
+https://farabi.university/students/25
+https://farabi.university/students/30
+https://farabi.university/students/31
+https://farabi.university/students/32
+https://farabi.university/students/33
+https://farabi.university/students/34
+https://farabi.university/students/35
+https://farabi.university/students/keremet/18
+https://welcome.kaznu.kz/en/education_programs/bachelor/
+https://welcome.kaznu.kz/en/education_programs/magistracy/
+https://welcome.kaznu.kz/en/education_programs/doctorate/

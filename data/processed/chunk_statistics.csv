@@ -1,0 +1,832 @@
+chunk_id,source,source_type,category,source_weight,program_level,chunk_size
+0,Academic-policy_Академическая политика 2025-2026 (,pdf,general,1.0,unknown,245
+1,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,102
+2,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,887
+3,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,910
+4,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,769
+5,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,122
+6,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,930
+7,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,961
+8,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,938
+9,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,984
+10,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,434
+12,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,960
+13,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,908
+14,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,966
+15,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,987
+16,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,985
+18,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,962
+19,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,971
+20,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,987
+21,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,916
+22,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,926
+23,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,431
+25,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,939
+26,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,913
+27,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,437
+28,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,974
+29,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,977
+30,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,102
+31,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,992
+32,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,988
+33,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,921
+34,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,912
+35,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,636
+37,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,926
+38,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,904
+39,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,986
+40,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,921
+41,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,916
+42,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,bachelor,504
+44,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,940
+45,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,953
+46,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,943
+47,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,996
+48,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,985
+49,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,375
+51,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,979
+52,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,437
+53,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,905
+54,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,936
+55,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,908
+56,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,873
+58,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,987
+59,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,926
+60,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,915
+61,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,706
+63,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,931
+64,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,377
+66,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,952
+67,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,927
+68,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,964
+69,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,958
+70,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,931
+71,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,468
+73,Academic-policy_Академическая политика 2025-2026 (,pdf,academic_rules,1.0,unknown,922
+74,Academic-policy_Академическая политика 2025-2026 (,pdf,academic_rules,1.0,unknown,959
+75,Academic-policy_Академическая политика 2025-2026 (,pdf,academic_rules,1.0,unknown,997
+76,Academic-policy_Академическая политика 2025-2026 (,pdf,academic_rules,1.0,unknown,954
+77,Academic-policy_Академическая политика 2025-2026 (,pdf,academic_rules,1.0,unknown,905
+78,Academic-policy_Академическая политика 2025-2026 (,pdf,academic_rules,1.0,unknown,399
+80,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,975
+81,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,961
+82,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,446
+83,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,979
+84,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,805
+85,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,master,738
+86,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,master,988
+87,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,master,972
+88,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,bachelor,104
+89,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,bachelor,920
+90,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,bachelor,965
+91,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,bachelor,962
+92,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,bachelor,929
+93,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,bachelor,927
+94,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,bachelor,833
+96,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,931
+97,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,918
+98,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,528
+99,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,987
+100,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,933
+102,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,903
+103,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,973
+104,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,970
+105,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,369
+106,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,388
+107,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,186
+108,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,924
+109,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,913
+110,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,978
+111,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,924
+112,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,557
+114,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,963
+115,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,976
+116,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,940
+117,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,952
+118,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,982
+119,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,unknown,586
+121,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,910
+122,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,980
+123,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,936
+124,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,978
+125,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,499
+127,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,965
+128,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,977
+129,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,913
+130,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,933
+131,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,996
+132,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,unknown,554
+134,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,996
+135,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,960
+136,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,992
+137,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,911
+138,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,943
+139,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,286
+141,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,master,944
+142,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,master,943
+143,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,master,994
+144,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,master,950
+145,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,master,973
+146,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,master,314
+148,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,bachelor,965
+149,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,bachelor,984
+150,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,bachelor,973
+151,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,bachelor,966
+152,Academic-policy_Академическая политика 2025-2026 (,pdf,visa,1.0,bachelor,773
+154,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,980
+155,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,954
+156,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,994
+157,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,951
+158,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,993
+159,Academic-policy_Академическая политика 2025-2026 (,pdf,admission,1.0,master,804
+161,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,960
+162,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,290
+163,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,930
+164,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,986
+165,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,932
+166,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,831
+168,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,975
+169,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,943
+170,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,998
+171,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,954
+172,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,904
+173,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,436
+175,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,974
+176,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,921
+177,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,831
+178,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,948
+179,Academic-policy_Академическая политика 2025-2026 (,pdf,scholarship,1.0,master,829
+181,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,986
+182,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,927
+183,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,961
+184,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,975
+185,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,master,700
+187,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,927
+188,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,970
+189,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,926
+190,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,987
+191,Academic-policy_Академическая политика 2025-2026 (,pdf,fees,1.0,bachelor,764
+193,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,958
+194,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,979
+195,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,989
+196,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,960
+197,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,928
+198,Academic-policy_Академическая политика 2025-2026 (,pdf,program,1.0,master,239
+199,Academic-policy_Академическая политика 2025-2026 (,pdf,general,1.0,unknown,355
+200,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,988
+201,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,448
+202,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,213
+203,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,924
+204,AI_Regulation_2024.pdf,pdf,program,1.0,master,194
+205,AI_Regulation_2024.pdf,pdf,program,1.0,master,988
+206,AI_Regulation_2024.pdf,pdf,program,1.0,master,964
+207,AI_Regulation_2024.pdf,pdf,program,1.0,master,393
+208,AI_Regulation_2024.pdf,pdf,program,1.0,master,508
+209,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,194
+210,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,957
+211,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,976
+212,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,982
+213,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,382
+214,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,438
+215,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,981
+216,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,983
+217,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,812
+218,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,310
+219,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,930
+220,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,980
+221,AI_Regulation_2024.pdf,pdf,general,1.0,unknown,541
+222,AI_Regulation_2024.pdf,pdf,academic_rules,1.0,unknown,194
+223,AI_Regulation_2024.pdf,pdf,academic_rules,1.0,unknown,926
+224,AI_Regulation_2024.pdf,pdf,academic_rules,1.0,unknown,941
+225,AI_Regulation_2024.pdf,pdf,academic_rules,1.0,unknown,857
+226,AI_Regulation_2024.pdf,pdf,fees,1.0,master,194
+227,AI_Regulation_2024.pdf,pdf,fees,1.0,master,929
+228,AI_Regulation_2024.pdf,pdf,fees,1.0,master,973
+229,AI_Regulation_2024.pdf,pdf,fees,1.0,master,948
+230,AI_Regulation_2024.pdf,pdf,fees,1.0,master,622
+231,AI_Regulation_2024.pdf,pdf,academic_rules,1.0,unknown,194
+232,AI_Regulation_2024.pdf,pdf,academic_rules,1.0,unknown,945
+233,AI_Regulation_2024.pdf,pdf,academic_rules,1.0,unknown,982
+234,AI_Regulation_2024.pdf,pdf,academic_rules,1.0,unknown,355
+235,AI_Regulation_2024.pdf,pdf,academic_rules,1.0,unknown,724
+236,AI_Regulation_2024.pdf,pdf,fees,1.0,unknown,196
+237,AI_Regulation_2024.pdf,pdf,fees,1.0,unknown,971
+238,AI_Regulation_2024.pdf,pdf,fees,1.0,unknown,204
+239,AI_Regulation_2024.pdf,pdf,fees,1.0,unknown,949
+240,AI_Regulation_2024.pdf,pdf,fees,1.0,unknown,960
+241,AI_Regulation_2024.pdf,pdf,fees,1.0,unknown,304
+242,AI_Regulation_2024.pdf,pdf,admission,1.0,unknown,196
+243,AI_Regulation_2024.pdf,pdf,admission,1.0,unknown,947
+244,AI_Regulation_2024.pdf,pdf,admission,1.0,unknown,928
+245,AI_Regulation_2024.pdf,pdf,admission,1.0,unknown,980
+246,AI_Regulation_2024.pdf,pdf,admission,1.0,unknown,325
+247,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,196
+248,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,991
+249,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,996
+250,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,875
+251,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,196
+252,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,933
+253,AI_Regulation_2024.pdf,pdf,program,1.0,unknown,421
+255,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,957
+256,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,965
+257,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,468
+258,Booklet_KazNU_2025.pdf,pdf,general,1.0,master,817
+259,Booklet_KazNU_2025.pdf,pdf,scholarship,1.0,unknown,976
+260,Booklet_KazNU_2025.pdf,pdf,scholarship,1.0,unknown,298
+261,Booklet_KazNU_2025.pdf,pdf,program,1.0,unknown,289
+262,Booklet_KazNU_2025.pdf,pdf,housing,1.0,unknown,176
+263,Booklet_KazNU_2025.pdf,pdf,program,1.0,phd,184
+264,Booklet_KazNU_2025.pdf,pdf,program,1.0,master,552
+265,Booklet_KazNU_2025.pdf,pdf,program,1.0,master,515
+266,Booklet_KazNU_2025.pdf,pdf,program,1.0,unknown,643
+267,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,509
+268,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,535
+269,Booklet_KazNU_2025.pdf,pdf,fees,1.0,phd,860
+270,Booklet_KazNU_2025.pdf,pdf,program,1.0,unknown,579
+271,Booklet_KazNU_2025.pdf,pdf,program,1.0,unknown,923
+274,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,305
+275,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,211
+276,Booklet_KazNU_2025.pdf,pdf,scholarship,1.0,unknown,971
+277,Booklet_KazNU_2025.pdf,pdf,scholarship,1.0,unknown,294
+278,Booklet_KazNU_2025.pdf,pdf,scholarship,1.0,unknown,976
+279,Booklet_KazNU_2025.pdf,pdf,scholarship,1.0,unknown,312
+280,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,385
+281,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,239
+282,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,420
+283,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,357
+284,Booklet_KazNU_2025.pdf,pdf,general,1.0,master,610
+285,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,503
+286,Booklet_KazNU_2025.pdf,pdf,services,1.0,bachelor,991
+287,Booklet_KazNU_2025.pdf,pdf,services,1.0,bachelor,992
+288,Booklet_KazNU_2025.pdf,pdf,services,1.0,bachelor,568
+289,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,983
+290,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,771
+291,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,475
+292,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,990
+293,Booklet_KazNU_2025.pdf,pdf,general,1.0,unknown,294
+297,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,966
+298,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,986
+299,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,992
+300,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,969
+301,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,989
+302,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,990
+303,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,461
+304,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,951
+305,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,999
+307,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,985
+308,https://farabi.university/students?lang=en,web,admission,0.7,bachelor,297
+309,https://farabi.university/students/17,web,services,0.7,unknown,996
+310,https://farabi.university/students/17,web,services,0.7,unknown,987
+311,https://farabi.university/students/17,web,services,0.7,unknown,988
+312,https://farabi.university/students/17,web,services,0.7,unknown,967
+313,https://farabi.university/students/17,web,services,0.7,unknown,992
+314,https://farabi.university/students/17,web,services,0.7,unknown,974
+315,https://farabi.university/students/17,web,services,0.7,unknown,416
+316,https://farabi.university/students/17,web,services,0.7,unknown,355
+317,https://farabi.university/students/17,web,services,0.7,unknown,893
+318,https://farabi.university/students/17,web,services,0.7,unknown,583
+319,https://farabi.university/students/17,web,services,0.7,unknown,448
+320,https://farabi.university/students/17,web,services,0.7,unknown,742
+321,https://farabi.university/students/17,web,services,0.7,unknown,688
+322,https://farabi.university/students/19,web,program,0.7,phd,996
+323,https://farabi.university/students/19,web,program,0.7,phd,987
+324,https://farabi.university/students/19,web,program,0.7,phd,988
+325,https://farabi.university/students/19,web,program,0.7,phd,967
+326,https://farabi.university/students/19,web,program,0.7,phd,992
+327,https://farabi.university/students/19,web,program,0.7,phd,974
+328,https://farabi.university/students/19,web,program,0.7,phd,451
+329,https://farabi.university/students/19,web,program,0.7,phd,479
+330,https://farabi.university/students/19,web,program,0.7,phd,748
+331,https://farabi.university/students/19,web,program,0.7,phd,660
+333,https://farabi.university/students/19,web,program,0.7,phd,843
+334,https://farabi.university/students/19,web,program,0.7,phd,817
+335,https://farabi.university/students/19,web,program,0.7,phd,825
+336,https://farabi.university/students/19,web,program,0.7,phd,871
+337,https://farabi.university/students/19,web,program,0.7,phd,823
+338,https://farabi.university/students/19,web,program,0.7,phd,859
+339,https://farabi.university/students/19,web,program,0.7,phd,923
+340,https://farabi.university/students/19,web,program,0.7,phd,560
+341,https://farabi.university/students/19,web,program,0.7,phd,862
+342,https://farabi.university/students/19,web,program,0.7,phd,816
+343,https://farabi.university/students/19,web,program,0.7,phd,981
+344,https://farabi.university/students/19,web,program,0.7,phd,236
+346,https://farabi.university/students/19,web,program,0.7,phd,928
+347,https://farabi.university/students/19,web,program,0.7,phd,545
+348,https://farabi.university/students/19,web,program,0.7,phd,520
+350,https://farabi.university/students/19,web,program,0.7,phd,946
+351,https://farabi.university/students/19,web,program,0.7,phd,588
+352,https://farabi.university/students/19,web,program,0.7,phd,927
+353,https://farabi.university/students/19,web,program,0.7,phd,984
+354,https://farabi.university/students/19,web,program,0.7,phd,560
+355,https://farabi.university/students/19,web,program,0.7,phd,683
+356,https://farabi.university/students/19,web,program,0.7,phd,904
+357,https://farabi.university/students/19,web,program,0.7,phd,348
+358,https://farabi.university/students/19,web,program,0.7,phd,579
+359,https://farabi.university/students/19,web,program,0.7,phd,727
+360,https://farabi.university/students/19,web,program,0.7,phd,709
+361,https://farabi.university/students/19,web,program,0.7,phd,741
+362,https://farabi.university/students/19,web,program,0.7,phd,743
+363,https://farabi.university/students/19,web,program,0.7,phd,740
+365,https://farabi.university/students/19,web,program,0.7,phd,862
+366,https://farabi.university/students/19,web,program,0.7,phd,920
+367,https://farabi.university/students/19,web,program,0.7,phd,769
+368,https://farabi.university/students/19,web,program,0.7,phd,794
+369,https://farabi.university/students/19,web,program,0.7,phd,765
+371,https://farabi.university/students/19,web,program,0.7,phd,958
+372,https://farabi.university/students/19,web,program,0.7,phd,977
+373,https://farabi.university/students/19,web,program,0.7,phd,698
+374,https://farabi.university/students/19,web,program,0.7,phd,900
+375,https://farabi.university/students/19,web,program,0.7,phd,595
+376,https://farabi.university/students/19,web,program,0.7,phd,459
+377,https://farabi.university/students/19,web,program,0.7,phd,910
+378,https://farabi.university/students/19,web,program,0.7,phd,669
+379,https://farabi.university/students/19,web,program,0.7,phd,829
+380,https://farabi.university/students/19,web,program,0.7,phd,696
+382,https://farabi.university/students/19,web,program,0.7,phd,990
+383,https://farabi.university/students/19,web,program,0.7,phd,552
+384,https://farabi.university/students/19,web,program,0.7,phd,840
+385,https://farabi.university/students/19,web,program,0.7,phd,764
+386,https://farabi.university/students/19,web,program,0.7,phd,974
+387,https://farabi.university/students/19,web,program,0.7,phd,215
+388,https://farabi.university/students/19,web,program,0.7,phd,900
+389,https://farabi.university/students/19,web,program,0.7,phd,143
+390,https://farabi.university/students/19,web,program,0.7,phd,831
+391,https://farabi.university/students/19,web,program,0.7,phd,963
+392,https://farabi.university/students/19,web,program,0.7,phd,807
+393,https://farabi.university/students/19,web,program,0.7,phd,463
+394,https://farabi.university/students/19,web,program,0.7,phd,500
+395,https://farabi.university/students/19,web,program,0.7,phd,992
+396,https://farabi.university/students/19,web,program,0.7,phd,889
+397,https://farabi.university/students/19,web,program,0.7,phd,300
+398,https://farabi.university/students/19,web,program,0.7,phd,632
+399,https://farabi.university/students/19,web,program,0.7,phd,888
+400,https://farabi.university/students/19,web,program,0.7,phd,927
+401,https://farabi.university/students/19,web,program,0.7,phd,949
+402,https://farabi.university/students/19,web,program,0.7,phd,768
+403,https://farabi.university/students/19,web,program,0.7,phd,994
+404,https://farabi.university/students/19,web,program,0.7,phd,719
+405,https://farabi.university/students/19,web,program,0.7,phd,761
+406,https://farabi.university/students/19,web,program,0.7,phd,583
+407,https://farabi.university/students/19,web,program,0.7,phd,432
+408,https://farabi.university/students/19,web,program,0.7,phd,908
+409,https://farabi.university/students/19,web,program,0.7,phd,897
+410,https://farabi.university/students/19,web,program,0.7,phd,768
+411,https://farabi.university/students/19,web,program,0.7,phd,627
+412,https://farabi.university/students/19,web,program,0.7,phd,979
+414,https://farabi.university/students/19,web,program,0.7,phd,887
+415,https://farabi.university/students/19,web,program,0.7,phd,844
+416,https://farabi.university/students/19,web,program,0.7,phd,736
+417,https://farabi.university/students/19,web,program,0.7,phd,798
+418,https://farabi.university/students/19,web,program,0.7,phd,928
+419,https://farabi.university/students/19,web,program,0.7,phd,664
+421,https://farabi.university/students/19,web,program,0.7,phd,931
+422,https://farabi.university/students/19,web,program,0.7,phd,657
+423,https://farabi.university/students/19,web,program,0.7,phd,950
+425,https://farabi.university/students/19,web,program,0.7,phd,897
+426,https://farabi.university/students/19,web,program,0.7,phd,573
+427,https://farabi.university/students/19,web,program,0.7,phd,935
+428,https://farabi.university/students/19,web,program,0.7,phd,493
+429,https://farabi.university/students/19,web,program,0.7,phd,335
+430,https://farabi.university/students/19,web,program,0.7,phd,759
+431,https://farabi.university/students/19,web,program,0.7,phd,950
+432,https://farabi.university/students/19,web,program,0.7,phd,732
+433,https://farabi.university/students/19,web,program,0.7,phd,818
+434,https://farabi.university/students/19,web,program,0.7,phd,883
+435,https://farabi.university/students/19,web,program,0.7,phd,660
+436,https://farabi.university/students/19,web,program,0.7,phd,556
+438,https://farabi.university/students/19,web,program,0.7,phd,889
+439,https://farabi.university/students/19,web,program,0.7,phd,786
+440,https://farabi.university/students/19,web,program,0.7,phd,382
+441,https://farabi.university/students/19,web,program,0.7,phd,542
+442,https://farabi.university/students/19,web,program,0.7,phd,879
+443,https://farabi.university/students/19,web,program,0.7,phd,961
+444,https://farabi.university/students/19,web,program,0.7,phd,921
+445,https://farabi.university/students/19,web,program,0.7,phd,708
+446,https://farabi.university/students/19,web,program,0.7,phd,889
+447,https://farabi.university/students/19,web,program,0.7,phd,504
+448,https://farabi.university/students/19,web,program,0.7,phd,777
+449,https://farabi.university/students/19,web,program,0.7,phd,612
+450,https://farabi.university/students/19,web,program,0.7,phd,837
+451,https://farabi.university/students/19,web,program,0.7,phd,970
+452,https://farabi.university/students/19,web,program,0.7,phd,258
+453,https://farabi.university/students/19,web,program,0.7,phd,621
+454,https://farabi.university/students/19,web,program,0.7,phd,968
+455,https://farabi.university/students/19,web,program,0.7,phd,539
+456,https://farabi.university/students/19,web,program,0.7,phd,982
+457,https://farabi.university/students/19,web,program,0.7,phd,590
+458,https://farabi.university/students/19,web,program,0.7,phd,773
+459,https://farabi.university/students/19,web,program,0.7,phd,969
+460,https://farabi.university/students/19,web,program,0.7,phd,457
+462,https://farabi.university/students/19,web,program,0.7,phd,917
+463,https://farabi.university/students/19,web,program,0.7,phd,938
+464,https://farabi.university/students/19,web,program,0.7,phd,533
+465,https://farabi.university/students/19,web,program,0.7,phd,688
+466,https://farabi.university/students/20,web,academic_rules,0.7,unknown,996
+467,https://farabi.university/students/20,web,academic_rules,0.7,unknown,987
+468,https://farabi.university/students/20,web,academic_rules,0.7,unknown,988
+469,https://farabi.university/students/20,web,academic_rules,0.7,unknown,967
+470,https://farabi.university/students/20,web,academic_rules,0.7,unknown,992
+471,https://farabi.university/students/20,web,academic_rules,0.7,unknown,974
+472,https://farabi.university/students/20,web,academic_rules,0.7,unknown,835
+473,https://farabi.university/students/20,web,academic_rules,0.7,unknown,842
+474,https://farabi.university/students/20,web,academic_rules,0.7,unknown,987
+475,https://farabi.university/students/20,web,academic_rules,0.7,unknown,991
+476,https://farabi.university/students/20,web,academic_rules,0.7,unknown,948
+477,https://farabi.university/students/20,web,academic_rules,0.7,unknown,835
+478,https://farabi.university/students/20,web,academic_rules,0.7,unknown,941
+479,https://farabi.university/students/20,web,academic_rules,0.7,unknown,980
+480,https://farabi.university/students/20,web,academic_rules,0.7,unknown,961
+481,https://farabi.university/students/20,web,academic_rules,0.7,unknown,765
+482,https://farabi.university/students/20,web,academic_rules,0.7,unknown,841
+483,https://farabi.university/students/20,web,academic_rules,0.7,unknown,939
+484,https://farabi.university/students/20,web,academic_rules,0.7,unknown,945
+485,https://farabi.university/students/20,web,academic_rules,0.7,unknown,910
+486,https://farabi.university/students/20,web,academic_rules,0.7,unknown,996
+487,https://farabi.university/students/20,web,academic_rules,0.7,unknown,555
+488,https://farabi.university/students/20,web,academic_rules,0.7,unknown,983
+489,https://farabi.university/students/20,web,academic_rules,0.7,unknown,873
+490,https://farabi.university/students/20,web,academic_rules,0.7,unknown,810
+491,https://farabi.university/students/20,web,academic_rules,0.7,unknown,864
+492,https://farabi.university/students/20,web,academic_rules,0.7,unknown,981
+493,https://farabi.university/students/20,web,academic_rules,0.7,unknown,327
+494,https://farabi.university/students/22,web,services,0.7,unknown,996
+495,https://farabi.university/students/22,web,services,0.7,unknown,987
+496,https://farabi.university/students/22,web,services,0.7,unknown,988
+497,https://farabi.university/students/22,web,services,0.7,unknown,967
+498,https://farabi.university/students/22,web,services,0.7,unknown,992
+499,https://farabi.university/students/22,web,services,0.7,unknown,974
+500,https://farabi.university/students/22,web,services,0.7,unknown,500
+501,https://farabi.university/students/22,web,services,0.7,unknown,994
+502,https://farabi.university/students/22,web,services,0.7,unknown,645
+503,https://farabi.university/students/22,web,services,0.7,unknown,848
+504,https://farabi.university/students/22,web,services,0.7,unknown,878
+505,https://farabi.university/students/22,web,services,0.7,unknown,960
+506,https://farabi.university/students/22,web,services,0.7,unknown,679
+508,https://farabi.university/students/22,web,services,0.7,unknown,959
+509,https://farabi.university/students/22,web,services,0.7,unknown,832
+510,https://farabi.university/students/22,web,services,0.7,unknown,442
+511,https://farabi.university/students/22,web,services,0.7,unknown,239
+512,https://farabi.university/students/22,web,services,0.7,unknown,362
+513,https://farabi.university/students/22,web,services,0.7,unknown,738
+514,https://farabi.university/students/22,web,services,0.7,unknown,274
+515,https://farabi.university/students/22,web,services,0.7,unknown,238
+516,https://farabi.university/students/22,web,services,0.7,unknown,988
+517,https://farabi.university/students/22,web,services,0.7,unknown,462
+518,https://farabi.university/students/22,web,services,0.7,unknown,983
+519,https://farabi.university/students/22,web,services,0.7,unknown,678
+520,https://farabi.university/students/22,web,services,0.7,unknown,952
+521,https://farabi.university/students/22,web,services,0.7,unknown,915
+522,https://farabi.university/students/22,web,services,0.7,unknown,954
+523,https://farabi.university/students/22,web,services,0.7,unknown,772
+524,https://farabi.university/students/22,web,services,0.7,unknown,485
+525,https://farabi.university/students/22,web,services,0.7,unknown,311
+526,https://farabi.university/students/22,web,services,0.7,unknown,976
+527,https://farabi.university/students/22,web,services,0.7,unknown,469
+529,https://farabi.university/students/22,web,services,0.7,unknown,962
+530,https://farabi.university/students/22,web,services,0.7,unknown,350
+532,https://farabi.university/students/22,web,services,0.7,unknown,975
+533,https://farabi.university/students/22,web,services,0.7,unknown,768
+534,https://farabi.university/students/22,web,services,0.7,unknown,722
+535,https://farabi.university/students/22,web,services,0.7,unknown,693
+536,https://farabi.university/students/22,web,services,0.7,unknown,979
+537,https://farabi.university/students/22,web,services,0.7,unknown,150
+539,https://farabi.university/students/22,web,services,0.7,unknown,513
+540,https://farabi.university/students/22,web,services,0.7,unknown,792
+541,https://farabi.university/students/22,web,services,0.7,unknown,247
+542,https://farabi.university/students/22,web,services,0.7,unknown,975
+543,https://farabi.university/students/23,web,services,0.7,unknown,996
+544,https://farabi.university/students/23,web,services,0.7,unknown,987
+545,https://farabi.university/students/23,web,services,0.7,unknown,988
+546,https://farabi.university/students/23,web,services,0.7,unknown,967
+547,https://farabi.university/students/23,web,services,0.7,unknown,992
+548,https://farabi.university/students/23,web,services,0.7,unknown,974
+549,https://farabi.university/students/23,web,services,0.7,unknown,472
+550,https://farabi.university/students/23,web,services,0.7,unknown,900
+551,https://farabi.university/students/23,web,services,0.7,unknown,884
+552,https://farabi.university/students/23,web,services,0.7,unknown,686
+553,https://farabi.university/students/23,web,services,0.7,unknown,316
+554,https://farabi.university/students/23,web,services,0.7,unknown,806
+555,https://farabi.university/students/23,web,services,0.7,unknown,798
+556,https://farabi.university/students/23,web,services,0.7,unknown,812
+557,https://farabi.university/students/23,web,services,0.7,unknown,544
+558,https://farabi.university/students/23,web,services,0.7,unknown,296
+559,https://farabi.university/students/23,web,services,0.7,unknown,824
+560,https://farabi.university/students/23,web,services,0.7,unknown,974
+561,https://farabi.university/students/23,web,services,0.7,unknown,707
+562,https://farabi.university/students/23,web,services,0.7,unknown,919
+563,https://farabi.university/students/23,web,services,0.7,unknown,715
+564,https://farabi.university/students/23,web,services,0.7,unknown,679
+565,https://farabi.university/students/23,web,services,0.7,unknown,990
+566,https://farabi.university/students/23,web,services,0.7,unknown,595
+568,https://farabi.university/students/23,web,services,0.7,unknown,969
+569,https://farabi.university/students/23,web,services,0.7,unknown,611
+570,https://farabi.university/students/23,web,services,0.7,unknown,496
+571,https://farabi.university/students/23,web,services,0.7,unknown,942
+572,https://farabi.university/students/23,web,services,0.7,unknown,909
+574,https://farabi.university/students/23,web,services,0.7,unknown,986
+575,https://farabi.university/students/23,web,services,0.7,unknown,966
+576,https://farabi.university/students/23,web,services,0.7,unknown,858
+577,https://farabi.university/students/23,web,services,0.7,unknown,906
+578,https://farabi.university/students/23,web,services,0.7,unknown,601
+580,https://farabi.university/students/23,web,services,0.7,unknown,713
+581,https://farabi.university/students/23,web,services,0.7,unknown,500
+582,https://farabi.university/students/23,web,services,0.7,unknown,884
+583,https://farabi.university/students/23,web,services,0.7,unknown,769
+584,https://farabi.university/students/23,web,services,0.7,unknown,366
+585,https://farabi.university/students/23,web,services,0.7,unknown,798
+586,https://farabi.university/students/23,web,services,0.7,unknown,902
+587,https://farabi.university/students/23,web,services,0.7,unknown,867
+588,https://farabi.university/students/23,web,services,0.7,unknown,570
+589,https://farabi.university/students/23,web,services,0.7,unknown,586
+590,https://farabi.university/students/23,web,services,0.7,unknown,825
+591,https://farabi.university/students/23,web,services,0.7,unknown,652
+592,https://farabi.university/students/23,web,services,0.7,unknown,705
+593,https://farabi.university/students/23,web,services,0.7,unknown,683
+594,https://farabi.university/students/23,web,services,0.7,unknown,934
+595,https://farabi.university/students/23,web,services,0.7,unknown,885
+596,https://farabi.university/students/23,web,services,0.7,unknown,887
+597,https://farabi.university/students/23,web,services,0.7,unknown,970
+598,https://farabi.university/students/23,web,services,0.7,unknown,631
+599,https://farabi.university/students/23,web,services,0.7,unknown,397
+601,https://farabi.university/students/23,web,services,0.7,unknown,660
+602,https://farabi.university/students/23,web,services,0.7,unknown,856
+603,https://farabi.university/students/23,web,services,0.7,unknown,841
+605,https://farabi.university/students/23,web,services,0.7,unknown,859
+606,https://farabi.university/students/23,web,services,0.7,unknown,330
+607,https://farabi.university/students/23,web,services,0.7,unknown,448
+608,https://farabi.university/students/23,web,services,0.7,unknown,560
+609,https://farabi.university/students/23,web,services,0.7,unknown,467
+610,https://farabi.university/students/23,web,services,0.7,unknown,888
+611,https://farabi.university/students/23,web,services,0.7,unknown,400
+612,https://farabi.university/students/23,web,services,0.7,unknown,972
+613,https://farabi.university/students/23,web,services,0.7,unknown,327
+614,https://farabi.university/students/24,web,services,0.7,unknown,996
+615,https://farabi.university/students/24,web,services,0.7,unknown,987
+616,https://farabi.university/students/24,web,services,0.7,unknown,988
+617,https://farabi.university/students/24,web,services,0.7,unknown,967
+618,https://farabi.university/students/24,web,services,0.7,unknown,992
+619,https://farabi.university/students/24,web,services,0.7,unknown,974
+620,https://farabi.university/students/24,web,services,0.7,unknown,976
+621,https://farabi.university/students/24,web,services,0.7,unknown,327
+622,https://farabi.university/students/25,web,services,0.7,unknown,996
+623,https://farabi.university/students/25,web,services,0.7,unknown,987
+624,https://farabi.university/students/25,web,services,0.7,unknown,988
+625,https://farabi.university/students/25,web,services,0.7,unknown,967
+626,https://farabi.university/students/25,web,services,0.7,unknown,992
+627,https://farabi.university/students/25,web,services,0.7,unknown,974
+628,https://farabi.university/students/25,web,services,0.7,unknown,534
+629,https://farabi.university/students/25,web,services,0.7,unknown,174
+630,https://farabi.university/students/25,web,services,0.7,unknown,913
+631,https://farabi.university/students/25,web,services,0.7,unknown,428
+632,https://farabi.university/students/25,web,services,0.7,unknown,408
+633,https://farabi.university/students/25,web,services,0.7,unknown,981
+635,https://farabi.university/students/25,web,services,0.7,unknown,989
+636,https://farabi.university/students/25,web,services,0.7,unknown,723
+637,https://farabi.university/students/25,web,services,0.7,unknown,486
+638,https://farabi.university/students/25,web,services,0.7,unknown,971
+639,https://farabi.university/students/25,web,services,0.7,unknown,389
+640,https://farabi.university/students/25,web,services,0.7,unknown,848
+642,https://farabi.university/students/25,web,services,0.7,unknown,988
+643,https://farabi.university/students/25,web,services,0.7,unknown,526
+644,https://farabi.university/students/25,web,services,0.7,unknown,892
+645,https://farabi.university/students/25,web,services,0.7,unknown,688
+646,https://farabi.university/students/30,web,services,0.7,unknown,996
+647,https://farabi.university/students/30,web,services,0.7,unknown,987
+648,https://farabi.university/students/30,web,services,0.7,unknown,988
+649,https://farabi.university/students/30,web,services,0.7,unknown,967
+650,https://farabi.university/students/30,web,services,0.7,unknown,992
+651,https://farabi.university/students/30,web,services,0.7,unknown,974
+652,https://farabi.university/students/30,web,services,0.7,unknown,959
+653,https://farabi.university/students/30,web,services,0.7,unknown,988
+654,https://farabi.university/students/30,web,services,0.7,unknown,327
+655,https://farabi.university/students/31,web,program,0.7,master,996
+656,https://farabi.university/students/31,web,program,0.7,master,987
+657,https://farabi.university/students/31,web,program,0.7,master,988
+658,https://farabi.university/students/31,web,program,0.7,master,967
+659,https://farabi.university/students/31,web,program,0.7,master,992
+660,https://farabi.university/students/31,web,program,0.7,master,974
+661,https://farabi.university/students/31,web,program,0.7,master,557
+662,https://farabi.university/students/31,web,program,0.7,master,444
+663,https://farabi.university/students/31,web,program,0.7,master,618
+664,https://farabi.university/students/31,web,program,0.7,master,494
+665,https://farabi.university/students/31,web,program,0.7,master,410
+666,https://farabi.university/students/31,web,program,0.7,master,917
+667,https://farabi.university/students/31,web,program,0.7,master,643
+668,https://farabi.university/students/31,web,program,0.7,master,711
+669,https://farabi.university/students/31,web,program,0.7,master,491
+670,https://farabi.university/students/31,web,program,0.7,master,818
+671,https://farabi.university/students/31,web,program,0.7,master,899
+672,https://farabi.university/students/31,web,program,0.7,master,121
+673,https://farabi.university/students/31,web,program,0.7,master,791
+674,https://farabi.university/students/31,web,program,0.7,master,968
+675,https://farabi.university/students/31,web,program,0.7,master,776
+676,https://farabi.university/students/31,web,program,0.7,master,944
+677,https://farabi.university/students/31,web,program,0.7,master,820
+678,https://farabi.university/students/31,web,program,0.7,master,469
+679,https://farabi.university/students/31,web,program,0.7,master,259
+680,https://farabi.university/students/31,web,program,0.7,master,821
+681,https://farabi.university/students/31,web,program,0.7,master,290
+682,https://farabi.university/students/31,web,program,0.7,master,904
+683,https://farabi.university/students/31,web,program,0.7,master,109
+684,https://farabi.university/students/31,web,program,0.7,master,939
+685,https://farabi.university/students/31,web,program,0.7,master,906
+686,https://farabi.university/students/31,web,program,0.7,master,243
+687,https://farabi.university/students/31,web,program,0.7,master,915
+688,https://farabi.university/students/31,web,program,0.7,master,656
+689,https://farabi.university/students/31,web,program,0.7,master,868
+690,https://farabi.university/students/31,web,program,0.7,master,828
+691,https://farabi.university/students/32,web,program,0.7,phd,996
+692,https://farabi.university/students/32,web,program,0.7,phd,987
+693,https://farabi.university/students/32,web,program,0.7,phd,988
+694,https://farabi.university/students/32,web,program,0.7,phd,967
+695,https://farabi.university/students/32,web,program,0.7,phd,992
+696,https://farabi.university/students/32,web,program,0.7,phd,974
+697,https://farabi.university/students/32,web,program,0.7,phd,529
+698,https://farabi.university/students/32,web,program,0.7,phd,939
+699,https://farabi.university/students/32,web,program,0.7,phd,722
+700,https://farabi.university/students/32,web,program,0.7,phd,520
+701,https://farabi.university/students/32,web,program,0.7,phd,733
+702,https://farabi.university/students/32,web,program,0.7,phd,938
+703,https://farabi.university/students/32,web,program,0.7,phd,169
+704,https://farabi.university/students/32,web,program,0.7,phd,714
+705,https://farabi.university/students/32,web,program,0.7,phd,845
+706,https://farabi.university/students/32,web,program,0.7,phd,948
+707,https://farabi.university/students/32,web,program,0.7,phd,567
+708,https://farabi.university/students/32,web,program,0.7,phd,420
+709,https://farabi.university/students/32,web,program,0.7,phd,920
+710,https://farabi.university/students/32,web,program,0.7,phd,915
+711,https://farabi.university/students/32,web,program,0.7,phd,555
+712,https://farabi.university/students/32,web,program,0.7,phd,702
+713,https://farabi.university/students/32,web,program,0.7,phd,924
+714,https://farabi.university/students/32,web,program,0.7,phd,448
+715,https://farabi.university/students/32,web,program,0.7,phd,695
+716,https://farabi.university/students/32,web,program,0.7,phd,859
+717,https://farabi.university/students/32,web,program,0.7,phd,881
+718,https://farabi.university/students/32,web,program,0.7,phd,625
+719,https://farabi.university/students/32,web,program,0.7,phd,500
+720,https://farabi.university/students/32,web,program,0.7,phd,669
+721,https://farabi.university/students/32,web,program,0.7,phd,772
+722,https://farabi.university/students/32,web,program,0.7,phd,792
+723,https://farabi.university/students/32,web,program,0.7,phd,950
+724,https://farabi.university/students/32,web,program,0.7,phd,984
+725,https://farabi.university/students/32,web,program,0.7,phd,967
+726,https://farabi.university/students/32,web,program,0.7,phd,925
+727,https://farabi.university/students/32,web,program,0.7,phd,760
+728,https://farabi.university/students/32,web,program,0.7,phd,971
+729,https://farabi.university/students/32,web,program,0.7,phd,966
+730,https://farabi.university/students/32,web,program,0.7,phd,995
+731,https://farabi.university/students/32,web,program,0.7,phd,190
+732,https://farabi.university/students/32,web,program,0.7,phd,910
+733,https://farabi.university/students/32,web,program,0.7,phd,777
+734,https://farabi.university/students/32,web,program,0.7,phd,892
+735,https://farabi.university/students/32,web,program,0.7,phd,891
+736,https://farabi.university/students/32,web,program,0.7,phd,143
+737,https://farabi.university/students/32,web,program,0.7,phd,152
+738,https://farabi.university/students/32,web,program,0.7,phd,910
+739,https://farabi.university/students/32,web,program,0.7,phd,255
+740,https://farabi.university/students/32,web,program,0.7,phd,505
+741,https://farabi.university/students/32,web,program,0.7,phd,708
+742,https://farabi.university/students/32,web,program,0.7,phd,973
+743,https://farabi.university/students/32,web,program,0.7,phd,806
+744,https://farabi.university/students/32,web,program,0.7,phd,815
+745,https://farabi.university/students/32,web,program,0.7,phd,858
+746,https://farabi.university/students/32,web,program,0.7,phd,938
+747,https://farabi.university/students/32,web,program,0.7,phd,949
+748,https://farabi.university/students/32,web,program,0.7,phd,988
+749,https://farabi.university/students/32,web,program,0.7,phd,951
+750,https://farabi.university/students/32,web,program,0.7,phd,715
+751,https://farabi.university/students/32,web,program,0.7,phd,981
+752,https://farabi.university/students/32,web,program,0.7,phd,327
+753,https://farabi.university/students/33,web,services,0.7,unknown,996
+754,https://farabi.university/students/33,web,services,0.7,unknown,987
+755,https://farabi.university/students/33,web,services,0.7,unknown,988
+756,https://farabi.university/students/33,web,services,0.7,unknown,967
+757,https://farabi.university/students/33,web,services,0.7,unknown,992
+758,https://farabi.university/students/33,web,services,0.7,unknown,974
+759,https://farabi.university/students/33,web,services,0.7,unknown,960
+760,https://farabi.university/students/33,web,services,0.7,unknown,327
+761,https://farabi.university/students/34,web,services,0.7,unknown,996
+762,https://farabi.university/students/34,web,services,0.7,unknown,987
+763,https://farabi.university/students/34,web,services,0.7,unknown,988
+764,https://farabi.university/students/34,web,services,0.7,unknown,967
+765,https://farabi.university/students/34,web,services,0.7,unknown,992
+766,https://farabi.university/students/34,web,services,0.7,unknown,974
+767,https://farabi.university/students/34,web,services,0.7,unknown,611
+768,https://farabi.university/students/34,web,services,0.7,unknown,946
+769,https://farabi.university/students/34,web,services,0.7,unknown,817
+770,https://farabi.university/students/34,web,services,0.7,unknown,279
+771,https://farabi.university/students/34,web,services,0.7,unknown,892
+772,https://farabi.university/students/34,web,services,0.7,unknown,969
+773,https://farabi.university/students/34,web,services,0.7,unknown,848
+774,https://farabi.university/students/34,web,services,0.7,unknown,507
+775,https://farabi.university/students/34,web,services,0.7,unknown,761
+777,https://farabi.university/students/34,web,services,0.7,unknown,757
+778,https://farabi.university/students/34,web,services,0.7,unknown,903
+779,https://farabi.university/students/34,web,services,0.7,unknown,908
+780,https://farabi.university/students/34,web,services,0.7,unknown,249
+782,https://farabi.university/students/34,web,services,0.7,unknown,927
+783,https://farabi.university/students/34,web,services,0.7,unknown,977
+784,https://farabi.university/students/34,web,services,0.7,unknown,972
+785,https://farabi.university/students/34,web,services,0.7,unknown,915
+786,https://farabi.university/students/34,web,services,0.7,unknown,756
+788,https://farabi.university/students/34,web,services,0.7,unknown,705
+789,https://farabi.university/students/34,web,services,0.7,unknown,721
+790,https://farabi.university/students/34,web,services,0.7,unknown,752
+791,https://farabi.university/students/34,web,services,0.7,unknown,688
+792,https://farabi.university/students/34,web,services,0.7,unknown,747
+793,https://farabi.university/students/34,web,services,0.7,unknown,572
+794,https://farabi.university/students/34,web,services,0.7,unknown,782
+795,https://farabi.university/students/34,web,services,0.7,unknown,951
+796,https://farabi.university/students/34,web,services,0.7,unknown,177
+798,https://farabi.university/students/34,web,services,0.7,unknown,827
+799,https://farabi.university/students/34,web,services,0.7,unknown,773
+801,https://farabi.university/students/34,web,services,0.7,unknown,899
+802,https://farabi.university/students/34,web,services,0.7,unknown,895
+803,https://farabi.university/students/34,web,services,0.7,unknown,967
+804,https://farabi.university/students/34,web,services,0.7,unknown,879
+805,https://farabi.university/students/34,web,services,0.7,unknown,975
+807,https://farabi.university/students/34,web,services,0.7,unknown,994
+808,https://farabi.university/students/34,web,services,0.7,unknown,860
+809,https://farabi.university/students/34,web,services,0.7,unknown,888
+810,https://farabi.university/students/34,web,services,0.7,unknown,521
+811,https://farabi.university/students/34,web,services,0.7,unknown,645
+812,https://farabi.university/students/34,web,services,0.7,unknown,688
+813,https://farabi.university/students/35,web,services,0.7,unknown,996
+814,https://farabi.university/students/35,web,services,0.7,unknown,987
+815,https://farabi.university/students/35,web,services,0.7,unknown,988
+816,https://farabi.university/students/35,web,services,0.7,unknown,967
+817,https://farabi.university/students/35,web,services,0.7,unknown,992
+818,https://farabi.university/students/35,web,services,0.7,unknown,974
+819,https://farabi.university/students/35,web,services,0.7,unknown,936
+820,https://farabi.university/students/35,web,services,0.7,unknown,707
+821,https://farabi.university/students/keremet/18,web,services,0.7,unknown,996
+822,https://farabi.university/students/keremet/18,web,services,0.7,unknown,987
+823,https://farabi.university/students/keremet/18,web,services,0.7,unknown,988
+824,https://farabi.university/students/keremet/18,web,services,0.7,unknown,967
+825,https://farabi.university/students/keremet/18,web,services,0.7,unknown,992
+826,https://farabi.university/students/keremet/18,web,services,0.7,unknown,974
+827,https://farabi.university/students/keremet/18,web,services,0.7,unknown,984
+828,https://farabi.university/students/keremet/18,web,services,0.7,unknown,848
+829,https://farabi.university/students/keremet/18,web,services,0.7,unknown,989
+830,https://farabi.university/students/keremet/18,web,services,0.7,unknown,523
+831,https://farabi.university/students/keremet/18,web,services,0.7,unknown,848
+832,https://farabi.university/students/keremet/18,web,services,0.7,unknown,977
+833,https://farabi.university/students/keremet/18,web,services,0.7,unknown,992
+834,https://farabi.university/students/keremet/18,web,services,0.7,unknown,987
+835,https://farabi.university/students/keremet/18,web,services,0.7,unknown,982
+836,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,997
+837,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,994
+838,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,997
+839,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,970
+840,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,995
+841,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,989
+842,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,979
+843,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,996
+844,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,990
+845,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,994
+846,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,987
+847,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,976
+848,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,991
+849,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,979
+850,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,986
+851,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,991
+852,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,856
+853,https://welcome.kaznu.kz/en/education_programs/bac,web,fees,0.7,bachelor,370
+854,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,987
+855,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,998
+856,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,978
+857,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,992
+858,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,980
+859,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,985
+860,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,958
+861,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,993
+862,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,971
+863,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,975
+864,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,998
+865,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,991
+866,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,995
+867,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,992
+868,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,995
+869,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,970
+870,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,971
+871,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,987
+872,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,992
+873,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,975
+874,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,966
+875,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,993
+876,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,903
+877,https://welcome.kaznu.kz/en/education_programs/mag,web,fees,0.7,bachelor,370
+878,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,983
+879,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,997
+880,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,994
+881,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,985
+882,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,987
+883,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,993
+884,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,971
+885,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,994
+886,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,990
+887,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,987
+888,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,992
+889,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,958
+890,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,989
+891,https://welcome.kaznu.kz/en/education_programs/doc,web,fees,0.7,bachelor,843

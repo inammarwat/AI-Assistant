@@ -1,0 +1,31 @@
+id,query,type,domain,expected_sub_queries
+1,What is the minimum transfer GPA for a Master's student to move from the 1st to the 2nd year?,simple_factual,academic,1
+2,How many academic credits must a bachelor's student complete to graduate under the standard 4-year program?,simple_factual,academic,1
+3,What happens if a student misses more than 50% of lessons in a discipline without a valid excuse?,simple_factual,academic,1
+4,What is the formula for calculating GPA according to the Academic Policy?,simple_factual,academic,1
+5,What is the difference between FX and F grades?,comparative,academic,2
+6,I am a 3rd-year bachelor's student with a GPA of 2.15. Can I be promoted to the next year? What happens to my state grant if I am retained?,multi_constraint,academic,3
+7,"If a student receives an FX grade, what opportunity do they have and what is the deadline?",simple_factual,academic,1
+8,How is the final grade for a course calculated using midterm and final exam scores?,simple_factual,academic,1
+9,What are the rules for using generative AI during final examinations?,simple_factual,ai_regulation,1
+10,What is the grading system at KazNU? Explain letter grades and numeric equivalents.,simple_factual,academic,1
+11,"When a student uses ChatGPT to prepare an assignment, what specific information must they include in the submission?",simple_factual,ai_regulation,1
+12,What are the main principles of artificial intelligence functioning according to the university AI Regulation?,simple_factual,ai_regulation,1
+13,Can a student use generative AI in their master's dissertation? What conditions must be met?,multi_constraint,ai_regulation,2
+14,How can students use AI tools in their studies according to university policy?,simple_factual,ai_regulation,1
+15,What types of social support does the university provide to low-income students?,simple_factual,scholarship,1
+16,What happens to a student's state educational grant if they are retained for a repeated year of study?,simple_factual,scholarship,1
+17,What GPA grades qualify a student for a state scholarship?,simple_factual,scholarship,1
+18,How many times per year are foreign citizens admitted to bachelor's and master's programs at KazNU?,simple_factual,admission,1
+19,What is the maximum allowed academic difference in credits when transferring from another university to KazNU?,simple_factual,admission,1
+20,Can a student transfer from one educational program to another within the same group of educational programs while keeping their grant?,simple_factual,admission,1
+21,What is the mission of Al-Farabi Kazakh National University?,simple_factual,general,1
+22,What is the main goal of KazNU according to its development strategy?,simple_factual,general,1
+23,How many faculties does KazNU have? Name at least five.,simple_factual,general,1
+24,What services does the Keremet center provide for students?,simple_factual,general,1
+25,What is the Univer information system used for?,simple_factual,general,1
+26,What platforms does KazNU use for Massive Open Online Courses (MOOCs)?,simple_factual,distance_learning,1
+27,What are the rules for students who need to study using distance learning technologies for medical reasons?,simple_factual,distance_learning,1
+28,What is the summer semester for and how long does it last?,simple_factual,academic,1
+29,"My master's program requires me to publish my research results. What is the university's recommendation for where to publish, and what are the rules for declaring AI use in that publication?",multi_constraint,academic,3
+30,The Academic Policy says a student can be expelled for violating academic integrity. What specific actions constitute a violation according to the Academic Integrity Policy?,multi_constraint,academic,2
